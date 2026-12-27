@@ -43,3 +43,16 @@ for name in ["apple", "gfw", "private", "category-ads-all", "google-cn"]:
     data = convert(name)
     assert len(data) > 50, (name, len(data))
     write({"category-ads-all":"ads.list"}.get(name, f"{name}.list"), data, f"{name} domains")
+
+# Mirror ACL4SSR ad lists (upstream fetched daily, served from this repo)
+for src, dst in [("BanAD", "banad.list"), ("BanProgramAD", "banprogramad.list")]:
+    url = f"https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/{src}.list"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "sr-rules-updater"})
+        text = urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
+    except Exception:
+        text = subprocess.check_output(["curl", "-fsSL", "--retry", "3", url], timeout=120).decode("utf-8")
+    lines = [l for l in text.splitlines() if l.strip() and not l.startswith("#")]
+    assert len(lines) > 500, (src, len(lines))
+    (ROOT / dst).write_text(f"# {src} mirror updated {TODAY}\n# Source: ACL4SSR/ACL4SSR (daily mirror)\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    print(dst, len(lines))
