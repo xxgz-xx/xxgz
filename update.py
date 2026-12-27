@@ -1,36 +1,45 @@
 #!/usr/bin/env python3
-"""Build 32 Shadowrocket DOMAIN-SET chunks from MetaCubeX cn (daily, curated)."""
-import urllib.request, pathlib, datetime
+"""Build Shadowrocket DOMAIN-SET files from MetaCubeX geosite lists (daily)."""
+import urllib.request, pathlib, datetime, subprocess
 
-def fetch(url):
+BASE = "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/{}.list"
+ROOT = pathlib.Path(__file__).parent
+TODAY = datetime.date.today().isoformat()
+
+def fetch(name):
+    url = BASE.format(name)
     for _ in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "sr-rules-updater"})
             return urllib.request.urlopen(req, timeout=60).read().decode("utf-8").splitlines()
         except Exception:
             pass
-    import subprocess
     return subprocess.check_output(["curl", "-fsSL", "--retry", "3", url], timeout=120).decode("utf-8").splitlines()
 
-meta = fetch("https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/cn.list")
+def convert(name):
+    domains = set()
+    for l in fetch(name):
+        l = l.strip()
+        if not l or l.startswith("#"):
+            continue
+        domains.add("." + l[2:] if l.startswith("+.") else l)
+    return sorted(domains)
 
-domains = set()
-for l in meta:
-    l = l.strip()
-    if not l or l.startswith("#"):
-        continue
-    domains.add("." + l[2:] if l.startswith("+.") else l)
+def write(fname, data, label):
+    text = (f"# {label} updated {TODAY}\n"
+            "# Source: MetaCubeX/meta-rules-dat geosite (daily)\n"
+            + "\n".join(data) + "\n")
+    (ROOT / fname).write_text(text, encoding="utf-8")
+    print(fname, len(data))
 
-data = sorted(domains)
-assert len(data) > 100000, len(data)
-n = 32
-per = (len(data) + n - 1) // n
-today = datetime.date.today().isoformat()
-root = pathlib.Path(__file__).parent
-for i in range(n):
-    chunk = data[i * per:(i + 1) * per]
-    text = (f"# CN domain split {i+1}/{n} updated {today}\n"
-            "# Source: MetaCubeX/meta-rules-dat geosite cn (daily)\n"
-            + "\n".join(chunk) + "\n")
-    (root / f"chinamax-{i+1:02d}.list").write_text(text, encoding="utf-8")
-print(f"total={len(data)} chunks={n} per~{per}")
+# CN: split into 32 chunks (single 1.5MB table fails Shadowrocket update)
+cn = convert("cn")
+assert len(cn) > 100000, len(cn)
+per = (len(cn) + 31) // 32
+for i in range(32):
+    write(f"chinamax-{i+1:02d}.list", cn[i*per:(i+1)*per], f"CN domain split {i+1}/32")
+
+for name in ["apple", "gfw", "private"]:
+    data = convert(name)
+    assert len(data) > 50, (name, len(data))
+    write(f"{name}.list", data, f"{name} domains")

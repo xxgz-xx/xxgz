@@ -1,7 +1,7 @@
 # sr-rules
 
-Split Shadowrocket DOMAIN-SET chunks (32 files, each ~50KB) of CN domains:
-MetaCubeX/meta-rules-dat geosite `cn` (updated daily, curated)
-the chunks daily at 19:17 UTC.
+Shadowrocket DOMAIN-SET files built daily from MetaCubeX/meta-rules-dat geosite:
+- chinamax-01..32.list: CN domains split into 32 chunks (~50KB each)
+- apple.list / gfw.list / private.list: Apple / GFW / LAN domains
 
-Files: chinamax-01.list ... chinamax-32.list
+GitHub Actions rebuilds them daily at 19:17 UTC via update.py.
