@@ -39,7 +39,7 @@ per = (len(cn) + 31) // 32
 for i in range(32):
     write(f"chinamax-{i+1:02d}.list", cn[i*per:(i+1)*per], f"CN domain split {i+1}/32")
 
-for name in ["apple", "gfw", "private"]:
+for name in ["apple", "gfw", "private", "category-ads-all", "google-cn"]:
     data = convert(name)
     assert len(data) > 50, (name, len(data))
-    write(f"{name}.list", data, f"{name} domains")
+    write({"category-ads-all":"ads.list"}.get(name, f"{name}.list"), data, f"{name} domains")
