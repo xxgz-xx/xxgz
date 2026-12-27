@@ -1,5 +1,28 @@
-# ChinaMaxNoIP_Domain split 26/32
-# Source: blackmatrix7/ios_rule_script (2026-10-28)
+# CN domain split 26/32 updated 2026-12-27
+# Sources: MetaCubeX/meta-rules-dat geosite cn (daily) + blackmatrix7 ChinaMaxNoIP (2026-10-28)
+.tclai.top
+.tclbusiness.com
+.tclclouds.com
+.tcljd.com
+.tclking.com
+.tclkqn.com
+.tclogx.com
+.tcloudbase.com
+.tcloudbase.net
+.tcloudbaseapi.com
+.tcloudbaseapp.com
+.tcloudbasegateway.com
+.tcloudbasestatic.com
+.tcloudbh.com
+.tcloudbi.com
+.tclouddrive.com
+.tcloudedu.com
+.tcloudfamily.com
+.tcloudhw.com
+.tcloudhw.net
+.tcloudit.com
+.tcloudit.net
+.tcloudlive.com
 .tcloudscdn.com
 .tcloudscdn.net
 .tcltech.com
@@ -16,6 +39,7 @@
 .tcoejox.shop
 .tcomall.com
 .tcp-crm.com
+.tcp.cm
 .tcp.hk
 .tcp.mk
 .tcp.pub
@@ -32,7 +56,9 @@
 .tcsisu.com
 .tcsnake.com
 .tcspbj.com
+.tcss.qq.com
 .tcsurg.org
+.tctask.com
 .tctip.com
 .tctong.com
 .tctpwebank.com
@@ -68,6 +94,7 @@
 .tdataspace.com
 .tdbbj.com
 .tdd.la
+.tddmp.com
 .tdfsm.com
 .tdgdy.org
 .tdgod.com
@@ -148,6 +175,7 @@
 .tdqs.com
 .tdrffh.com
 .tds-1300.com
+.tdsdk.cpatrk.net
 .tdsfiles.com
 .tdshbao.com
 .tdsjbj.com
@@ -241,6 +269,7 @@
 .tecompharma.com
 .tecorigin.com
 .tecreal.com
+.tecunonline.com
 .tecyle.com
 .teda-veolia.com
 .tedagas.com
@@ -264,6 +293,7 @@
 .tegoushe.com
 .tegvzpvz.com
 .tehang.com
+.tehd2r.com
 .tehlin-bj.com
 .tehub.com
 .tehuituan.com
@@ -464,6 +494,7 @@
 .tencentdb.com
 .tencentddos.com
 .tencentdevices.com
+.tencentdi.com
 .tencentdigitalassistant.com
 .tencentdmp.com
 .tencentdms.com
@@ -501,10 +532,13 @@
 .tencentlink.com
 .tencentlkfz.com
 .tencentlog.com
+.tencentmaas.com
 .tencentmail.com
 .tencentmdb.com
 .tencentmeeting.com
 .tencentmfa.com
+.tencentmind.com
+.tencentmiying.com
 .tencentmovie.com
 .tencentmusic.com
 .tencentoa.com
@@ -553,10 +587,14 @@
 .tenchii.com
 .tencity.com
 .tendacn.com
+.tendata.net
 .tendawifi.com
 .tendbcluster.com
 .tendbcluster.net
+.tendcloud.com
 .tendcode.com
+.tenddata.com
+.tenddata.net
 .tendfo.com
 .tendis.net
 .tendrones.com
@@ -624,6 +662,7 @@
 .tenorshare.tw
 .tenovatech.com
 .tenpay.com
+.tenpayglobal.com
 .tenqent.com
 .tenrays.com
 .tensafe.com
@@ -650,8 +689,10 @@
 .teodns.com
 .teodns.net
 .teown.com
+.teoyouth.com
 .tepcb.com
 .tepin.hk
+.tequanma.com
 .terabuy.com
 .terapark.com
 .terapines.com
@@ -670,6 +711,7 @@
 .terrytec.com
 .teruide.net
 .tese5.com
+.tesegroup.com
 .tesegu.com
 .tesery.com
 .tesexiu.com
@@ -679,6 +721,7 @@
 .tesolsh.com
 .tesoon.com
 .test-cignacmb.com
+.testads.api.my7v.com
 .testbird.com
 .testcoo.com
 .testeb.com
@@ -687,6 +730,7 @@
 .testict.com
 .testin.im
 .testinsight.net
+.testjp.globalsign.com
 .testlrq.com
 .testmrrvendor.com
 .testroad.org
@@ -699,6 +743,7 @@
 .tesys.online
 .tetcm.com
 .tetegu.com
+.tetraelc.com
 .tetrisone.com
 .tetuijiudian.com
 .teuxipet.com
@@ -758,6 +803,7 @@
 .tftplay.com
 .tfxqrmyy.com
 .tfyum.net
+.tfzhjg.com
 .tfzikao.com
 .tfzq.com
 .tg-vision.com
@@ -787,6 +833,7 @@
 .tgo-ai.com
 .tgovcloud.com
 .tgpro.net
+.tgpro.top
 .tgprocs.net
 .tgr365.com
 .tgshiguan.com
@@ -804,7 +851,9 @@
 .th-tencentclb.work
 .th-water.net
 .th.bing.com
+.th21333.com
 .th99.com
+.thaicn.com
 .thailycare.com
 .thaivor.com
 .thaiyellowpagesusa.com
@@ -832,6 +881,7 @@
 .theantiagingshow.com
 .thearenacapital.com
 .theateliercouture.com
+.theatomdata.com
 .thebeastshop.com
 .thebeijinger.com
 .thebeijingnews.com
@@ -849,6 +899,7 @@
 .thefastimg.com
 .thefastmake.com
 .thefastvideo.com
+.thefatherofsalmon.com
 .thefilehosting.com
 .thefrodo.com
 .thegiac.com
@@ -860,6 +911,7 @@
 .thejamy.com
 .thejiangmen.com
 .thejie.com
+.thejoyridegames.com
 .thejoyrun.com
 .thekunlunbeijing.com
 .thekunlunjingan.com
@@ -890,8 +942,10 @@
 .thepuli.com
 .theringlive.com
 .thesetech.com
+.theshikilab.com
 .thesmartmelon.com
 .theszt.com
+.theta.sogoucdn.com
 .thetali.com
 .thethirdmedia.com
 .thetigerhood.com
@@ -904,6 +958,7 @@
 .thewhitedragons.com
 .thewowa.com
 .thexnode.com
+.theyojoy.com
 .theytree.com
 .thfdc.net
 .thfdcsoft.com
@@ -968,8 +1023,10 @@
 .threadcn.com
 .threatbook.com
 .threatbook.net
+.threep.top
 .threetong.com
 .threewater.net
+.threewinnersid.com
 .thrive-chemicals.com
 .ths123.com
 .ths8.com
@@ -993,6 +1050,7 @@
 .thunlp.org
 .thupdi.com
 .thvow.com
+.thw8p8.com
 .thwater.com
 .thwgetsy.com
 .thwiki.cc
@@ -1008,6 +1066,7 @@
 .thyuu.com
 .thz56.com
 .thzab.com
+.thztv.net
 .thzu.cc
 .ti-solar.com
 .ti0s.com
@@ -1040,6 +1099,7 @@
 .tiancichina.com
 .tiancity.com
 .tiancitycdn.com
+.tiandi.com
 .tiandirenfarm.com
 .tianditao.com
 .tianditu.com
@@ -1070,6 +1130,7 @@
 .tianhonglaser.com
 .tianhuixile.com
 .tianhujy.com
+.tianhw.top
 .tianiot.com
 .tianji368.com
 .tianjiachem.com
@@ -1112,6 +1173,7 @@
 .tianmapharma.com
 .tianmawx.com
 .tianmaying.com
+.tianmidian.com
 .tianmimiclub.com
 .tianmu.mobi
 .tianmu.net
@@ -1120,6 +1182,7 @@
 .tianmunews.com
 .tianmupe.com
 .tiannilaw.com
+.tianning.xyz
 .tianninghr.com
 .tiannucoating.com
 .tiannv.com
@@ -1185,6 +1248,7 @@
 .tiantianfunds.com
 .tiantianleshuiguo.com
 .tiantianquce.com
+.tiantiansoft.com
 .tiantiantiaosheng.com
 .tiantianxieye.com
 .tiantingfm.com
@@ -1264,11 +1328,13 @@
 .tiaomaruanjian.com
 .tiaona.com
 .tiaooo.com
+.tiaotiao.store
 .tiaotiaotang.net
 .tiaovon.com
 .tiaoyue.xyz
 .tiaozaoj.com
 .tiaozhanbei.net
+.tiapi.net
 .tiatiatoutiao.com
 .tibaitong.com
 .tibet3.com
@@ -1305,6 +1371,7 @@
 .tidemedia.com
 .tidepharm.com
 .tidesec.com
+.tidesight.com
 .tideswing.fun
 .tidi.mobi
 .tiduyun.com
@@ -1336,6 +1403,7 @@
 .tietuo.work
 .tieweishi.com
 .tieww.com
+.tiexing.com
 .tiexing.net
 .tiexiuyugudao.com
 .tiexue.net
@@ -1348,8 +1416,12 @@
 .tiger-info.com
 .tiger-motion.com
 .tiger2doudou.com
+.tigerbbs.com
+.tigerbrokers.com
+.tigerbrokers.net
 .tigerdns.com
 .tigeresop.com
+.tigerfintech.com
 .tigermed.net
 .tigermedgrp.com
 .tigersecurities.com
@@ -1364,6 +1436,7 @@
 .tijox.com
 .tijox.hk
 .tijox.net
+.tik-tokapi.com
 .tik2019.com
 .tikersport.com
 .tikmob.com
@@ -1377,6 +1450,7 @@
 .timbrd.com
 .time-weekly.com
 .time-year.com
+.time.izatcloud.net
 .time163.com
 .timecha.com
 .timecloud.us
@@ -1445,6 +1519,7 @@
 .tingniukeji.com
 .tingpiting.com
 .tingroom.com
+.tingruiwuye.com
 .tingshubao.net
 .tingshuo51.com
 .tingshuowan.com
@@ -1455,6 +1530,7 @@
 .tingxi8.com
 .tingxiaoyou.com
 .tingyulou.com
+.tingyun.com
 .tingyutech.net
 .tiniangroup.com
 .tinigame.xyz
@@ -1488,6 +1564,7 @@
 .tiprpress.com
 .tipsoon.com
 .tiqakcrxmyca6i.com
+.tiqcdn.com
 .tiqiaa.com
 .tiqianle.com
 .tirechina.net
@@ -1548,6 +1625,7 @@
 .tjab.org
 .tjafxh.com
 .tjaide.com
+.tjasset.com
 .tjbb.com
 .tjbearing.com
 .tjbh.com
@@ -1579,7 +1657,9 @@
 .tjfengfan.com
 .tjfer.com
 .tjflcpw.com
+.tjfuxinjia.com
 .tjfxdx.com
+.tjfxhb.com
 .tjfytech.com
 .tjgdjt.com
 .tjgg88.com
@@ -1592,6 +1672,7 @@
 .tjhyzyxy.com
 .tjian.com
 .tjinsuo.com
+.tjj.com
 .tjjfrh.com
 .tjjhqyy.com
 .tjjiaotong.com
@@ -1613,16 +1694,21 @@
 .tjmhc.com
 .tjmldy.com
 .tjmuch.com
+.tjnhscgs.com
 .tjnjw.com
 .tjoy.biz
 .tjpa-china.org
 .tjpma.org
 .tjpme.com
 .tjportnet.com
+.tjq.com
+.tjqonline.cn
 .tjqq.cc
 .tjrenliziyuan.com
 .tjrenmu.com
+.tjrywlkj.online
 .tjrzzl.com
+.tjship.com
 .tjsjnxh.com
 .tjsjwygg.com
 .tjsjx.com
@@ -1652,6 +1738,7 @@
 .tjxiqi.com
 .tjxxcl.com
 .tjxz.cc
+.tjysyjs.com
 .tjyun.com
 .tjzb.com
 .tjzcsj.com
@@ -1679,6 +1766,7 @@
 .tkgame.com
 .tkhealthcare.com
 .tkjzym.com
+.tkll12131nb.com
 .tkmedicare.com
 .tkpension.com
 .tkplusemi.com
@@ -1718,6 +1806,7 @@
 .tlgslb.com
 .tlhjjc.com
 .tlhmhd.com
+.tlhr.net
 .tlink.io
 .tlinkaccess.com
 .tlinkaccess2.com
@@ -1794,6 +1883,7 @@
 .tljob8001.com
 .tljwbj.com
 .tljx.net
+.tlkg.com
 .tlomo.com
 .tloongroup.com
 .tlqwine.com
@@ -1822,9 +1912,11 @@
 .tm51.com
 .tm5ad.com
 .tmaill.com
+.tmall
 .tmall.com
 .tmall.hk
 .tmall.ru
+.tmallalicdn.com
 .tmallgenie.com
 .tmallgenieapi.com
 .tmallplay.net
@@ -1836,6 +1928,8 @@
 .tmc-youqun.com
 .tmcdn.net
 .tmctool.com
+.tmead.y.qq.com
+.tmeadcomm.y.qq.com
 .tmecd.com
 .tmeiju.com
 .tmeoa.com
@@ -1854,6 +1948,7 @@
 .tmjl.ai
 .tmjob88.com
 .tmkoo.com
+.tmlyun.com
 .tmoxrobot.com
 .tmqd.me
 .tmqd.so
@@ -1901,10 +1996,12 @@
 .tngdigital.com.my
 .tnodenow.com
 .tnong.com
+.tns.simba.taobao.com
 .tnsou.com
 .tnzuwu.com
 .to-future.net
 .to2025.com
+.to8to.com
 .to999.com
 .toaobg.com
 .toast.pub
@@ -1934,6 +2031,7 @@
 .todayisp.net
 .todaymedtech.com
 .todaynic.com
+.todaysec.com
 .todayyj.com
 .todesk.com
 .todgo.com
@@ -1968,6 +2066,7 @@
 .token-ad.com
 .token-sensor.com
 .tokenglish.com
+.tokenrhythm.studio
 .tokensky.net
 .tokimekiclub.org
 .tol.vip
@@ -1983,6 +2082,7 @@
 .tomdiy.com
 .tomley.com
 .tommsoft.com
+.tomonline-inc.com
 .tomoremusic.com
 .tompda.com
 .tomson-group.com
@@ -2000,6 +2100,7 @@
 .tongbanjie.com
 .tongbaoyun.com
 .tongbb.net
+.tongbu.com
 .tongbupan.com
 .tongbusj.com
 .tongcheng.cc
@@ -2033,6 +2134,7 @@
 .tongjia.com
 .tongjiai.com
 .tongjijs.com
+.tongjiniao.com
 .tongkask.com
 .tongleer.com
 .tonglei.com
@@ -2076,6 +2178,7 @@
 .tongxianghuicn.com
 .tongxiangshun.com
 .tongxiclub.com
+.tongxids.com
 .tongxiehui.net
 .tongxigroup.com
 .tongxin.com
@@ -2122,6 +2225,7 @@
 .tonki-tpms.com
 .tonksz.com
 .tonlyele.com
+.tonnn.com
 .tonnp.com
 .tonsontec.com
 .tontian.com
@@ -2139,6 +2243,7 @@
 .tool.la
 .tool.lu
 .tool56.com
+.tooldeer.com
 .tooleemesse.com
 .toolgg.com
 .toolkk.com
@@ -2207,6 +2312,7 @@
 .topit.pro
 .topjoy.com
 .topjoycloud.com
+.topkee.com
 .topkhealth.com
 .topku.com
 .toplife.com
@@ -2257,6 +2363,7 @@
 .topwalk.com
 .topway.org
 .topwaysoft.com
+.topwd.top
 .topwidgets.com
 .topwinchance.com
 .topwinfo.com
@@ -2318,6 +2425,8 @@
 .touchsprite.com
 .touchsprite.net
 .touchstudio.net
+.touchxd.com
+.touclick.com
 .touduyu.com
 .toufu321.com
 .tougongjiao.com
@@ -2342,6 +2451,7 @@
 .tourunion.com
 .tourzhenjiang.com
 .tourzj.com
+.toushibao.com
 .toushivip.com
 .toutiao.com
 .toutiao.org
@@ -2370,6 +2480,7 @@
 .toutiaolite2.com
 .toutiaoliving.com
 .toutiaonanren.com
+.toutiaopage.com
 .toutiaopan.com
 .toutiaopanapi.com
 .toutiaopic.com
@@ -2414,6 +2525,7 @@
 .toysir.com
 .toysol.com
 .toywx.com
+.tozzger.com
 .tp-data.com
 .tp-hivi.com
 .tp82.com
@@ -2445,6 +2557,7 @@
 .tpshleasing.com
 .tpsns.com
 .tpstatic.net
+.tpstelemetry.tencent.com
 .tpsxs.com
 .tpszw.com
 .tpturang.com
@@ -2493,17 +2606,29 @@
 .tr-test.net
 .tr-testboe.net
 .tr89.com
+.trace.qq.com
 .trace4me.com
 .tracefact.net
 .tracegd.com
 .traceint.com
 .tracestour.com
 .tracevision.tv
+.track.lc.quark.cn
+.track.sohu.com
+.tracker.ai.xiaomi.com
+.tracker.ink
+.tracker.xiaomixiaoai.com
+.tracking.mcdonalds.com.cn
+.tracking.miui.com
+.trackingio.com
 .trackingmore.com
+.trackingprd.hwwt8.com
+.trackserver.shuxinyc.com
 .tracup.com
 .tracyclass.com
 .tradaquan.com
 .tradeblazer.net
+.tradeflow.chat
 .tradeleo.com
 .trademanager.com
 .trademessenger.com
@@ -2515,7 +2640,10 @@
 .tradingcomps.com
 .tradinghero.com
 .tradow.com
+.tradplus.com
+.tradplusad.com
 .trae.guru
+.trafstore.com
 .traineexp.com
 .trainingipv6.com
 .trainnets.com
@@ -2550,6 +2678,7 @@
 .transsion-os.com
 .transsscoco.com
 .transthera.com
+.transub.cc
 .transwarp.io
 .transwiki.org
 .tranwit.com
@@ -2703,6 +2832,7 @@
 .trustmo.com
 .trustmover.com
 .trustmta.com
+.trustutn.org
 .trustwe.com
 .trutes.com
 .truthsinfo.com
@@ -2728,6 +2858,7 @@
 .ts.cc
 .ts0775.com
 .ts100.com
+.ts166.net
 .ts16949px.com
 .ts16949rz.org
 .ts3.hk
@@ -2951,6 +3082,7 @@
 .ttvmexmk.com
 .ttvod.net
 .ttwanjia.com
+.ttwebview.com
 .ttwifi.net
 .ttwx.com
 .ttwxh.com
@@ -2968,6 +3100,8 @@
 .ttyqm.com
 .ttysq.com
 .ttyuyin.com
+.ttyyuuoo.com
+.ttz.com
 .ttzcw.com
 .ttzubao.com
 .ttzyw.com
@@ -2999,6 +3133,7 @@
 .tuanshan.com
 .tuantuangame.com
 .tuanxue360.com
+.tuanxue360.net
 .tuanyougou.com
 .tuanyuan520.com
 .tuanyx.com
@@ -3055,6 +3190,7 @@
 .tuiaaaf.com
 .tuiaaag.com
 .tuiabq.com
+.tuiapple.com
 .tuibear.com
 .tuiberry.com
 .tuiclick.com
@@ -3067,6 +3203,7 @@
 .tuielf.com
 .tuielf.vip
 .tuifeiapi.com
+.tuifish.com
 .tuiguang91.com
 .tuiguangjia.com
 .tuijianxin.com
@@ -3081,6 +3218,7 @@
 .tuimob.com
 .tuimotuimo.com
 .tuimy.com
+.tuinei.com
 .tuipeanut.com
 .tuipear.com
 .tuipinpai.com
@@ -3090,6 +3228,7 @@
 .tuishubang.com
 .tuishujun.com
 .tuisnake.com
+.tuitiger.com
 .tuitui.info
 .tuitui99.com
 .tuituifang.com
@@ -3219,6 +3358,8 @@
 .tushumi.cc
 .tushumi.com
 .tushuokeji.net
+.tusiart.com
+.tusiassets.com
 .tusij.com
 .tusiot.com
 .tusmedicine.com
@@ -3300,6 +3441,7 @@
 .tvhuan.com
 .tvjianshen.com
 .tvkuai.com
+.tvlumi.com
 .tvmao.com
 .tvoao.com
 .tvodapi.com
@@ -3308,6 +3450,7 @@
 .tvt.im
 .tvt85.com
 .tvuctgze.com
+.tvustream.com
 .tvxio.com
 .tvzhe.com
 .tvzn.com
@@ -3317,10 +3460,12 @@
 .twanxi.com
 .twb520.com
 .twbuild.org
+.twcczhu.com
 .twd2.me
 .twd2.net
 .twdxdl.com
 .tweakcube.com
+.twh5.com
 .twheixiong.com
 .twinkledeals.com
 .twinkstar.com
@@ -3344,6 +3489,7 @@
 .twyxi.com
 .twz1t32lzy.com
 .twzilla.com
+.twzui6.com
 .tx-exhibition.com
 .tx-livetools.com
 .tx-trans.com
@@ -3395,49 +3541,9 @@
 .txgirl2.com
 .txhttpdns.net
 .txhy1699.com
+.txie.club
 .txitech.com
 .txjhqh.com
 .txjscl.com
 .txjsjgs888.com
 .txjy689.com
-.txkjaisa.asia
-.txlctong.com
-.txleshare.com
-.txlivecdn.com
-.txlivecdn2.com
-.txlt.com
-.txlzp.com
-.txmcu.com
-.txmdb.com
-.txmkf.com
-.txon.net
-.txooo.com
-.txqcw.net
-.txqq.com
-.txqq789.com
-.txresearch.com
-.txrjy.com
-.txrpic.com
-.txrz.com
-.txrzx.com
-.txscdn.com
-.txsdk.com
-.txsec.com
-.txsf.com
-.txssw.com
-.txstatic.com
-.txt101.com
-.txt321.com
-.txtbbs.com
-.txtduo.com
-.txtelsig.com
-.txtshuku.org
-.txttgj.com
-.txttool.com
-.txtyxg.com
-.txuwft6117.vip
-.txvat.com
-.txvideo1.com
-.txvideo2.com
-.txwb.com
-.txweekly.com

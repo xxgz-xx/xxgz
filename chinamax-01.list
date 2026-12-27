@@ -1,5 +1,5 @@
-# ChinaMaxNoIP_Domain split 1/32
-# Source: blackmatrix7/ios_rule_script (2026-10-28)
+# CN domain split 1/32 updated 2026-12-27
+# Sources: MetaCubeX/meta-rules-dat geosite cn (daily) + blackmatrix7 ChinaMaxNoIP (2026-10-28)
 .0.zone
 .00.net
 .000.link
@@ -34,6 +34,7 @@
 .000868atz2.shop
 .0009.xin
 .000b0fb9410281.beer
+.000dn.com
 .000pc.net
 .001.com
 .001060.com
@@ -56,10 +57,12 @@
 .00257.com
 .002574.com
 .0028.xin
+.002lzj.com
 .0033.com
 .00333118.com
 .0037wan.com
 .00394.net
+.003store.com
 .004.xin
 .0044696.com
 .004678.com
@@ -215,6 +218,7 @@
 .021dianyuan.com
 .021dzjx.com
 .021east.com
+.021elikeme.com
 .021gjhb.com
 .021huaying.com
 .021images.com
@@ -297,6 +301,7 @@
 .027chwl.com
 .027chx.com
 .027cloud.com
+.027dir.com
 .027eat.com
 .027g3nkf40.com
 .027hpedu.com
@@ -346,6 +351,7 @@
 .02b5c31e511032.beer
 .02d.com
 .02hm.com
+.02kdid.com
 .02lb.com
 .02lu.com
 .02pew65z89.com
@@ -376,6 +382,7 @@
 .03256.xin
 .0328.com
 .032ab0b0a10292.beer
+.033.com
 .033033.com
 .0333.xin
 .03369709d10301.beer
@@ -404,6 +411,7 @@
 .0379wan.com
 .037lcq08115.xin
 .038d0addd10241.beer
+.03917003.com
 .0391fc.com
 .03b2ef6fe1960045.com
 .03bcyh2069.xin
@@ -453,6 +461,7 @@
 .0472.com
 .0476vip.com
 .048.xin
+.04805545.com
 .049.com
 .049.xin
 .04a1to24453.xin
@@ -625,6 +634,7 @@
 .0635.com
 .0635.xin
 .0635easy.com
+.06362.com
 .064.xin
 .065201.com
 .065423cd010311.beer
@@ -723,6 +733,7 @@
 .0755hj.com
 .0755hz.com
 .0755jz.net
+.0755rc.com
 .0755sszx.net
 .0755yf.net
 .0756fang.com
@@ -739,6 +750,7 @@
 .0759yc.com
 .076.xin
 .0760.com
+.0760man.com
 .0760rc.com
 .076299.com
 .076299.net
@@ -877,9 +889,11 @@
 .0939.net
 .093nd9.com
 .094.xin
+.0941.org
 .09451.com
 .094j35.com
 .095.xin
+.09517260.com
 .095196555.com
 .09527.xin
 .0952xh.com
@@ -1035,6 +1049,7 @@
 .0voice.com
 .0x3.com
 .0x3.me
+.0x5.me
 .0x9.me
 .0xaa55.com
 .0xffff.one
@@ -1078,6 +1093,7 @@
 .1000plan.org
 .1000qm.vip
 .1000qs.com
+.1000su.com
 .1000thinktank.com
 .1000tuan.com
 .1000uc.com
@@ -1102,11 +1118,13 @@
 .10034.com
 .100520.com
 .100580.com
+.100669.com
 .1008120.com
 .10086.com
 .10086.games
 .10086.world
 .1008656.com
+.1008691.com
 .10086kuaixiu.com
 .100allin.com
 .100alpha.com
@@ -1163,7 +1181,9 @@
 .100szy.com
 .100t.com
 .100tal.com
+.100te.com
 .100tmt.com
+.100tone.com
 .100top1.com
 .100try.com
 .100tv.com
@@ -1223,6 +1243,7 @@
 .1065m.com
 .10666114.net
 .1073.com
+.107788.com
 .1088hg41.com
 .108addf0811012.beer
 .108ai.com
@@ -1287,6 +1308,7 @@
 .112seo.com
 .112wan.com
 .11315.com
+.1133.cc
 .11343.com
 .113989.com
 .113dh.com
@@ -1362,6 +1384,7 @@
 .117y.com
 .118114.net
 .118360.com
+.1188.com
 .1188fc.com
 .118cy.com
 .118inns.com
@@ -1388,6 +1411,7 @@
 .11flow.com
 .11g.com
 .11gai.com
+.11h5.com
 .11job.com
 .11job.net
 .11ka.com
@@ -1435,6 +1459,7 @@
 .121wty.com
 .122521.com
 .12272.vip
+.12291.com
 .122bid.com
 .122c3e52810272.beer
 .122cn.net
@@ -1454,6 +1479,7 @@
 .12317.com
 .12317wan.com
 .1231818.com
+.12322app.com
 .123242.com
 .123245.com
 .123254.com
@@ -1511,6 +1537,7 @@
 .123baofeng.com
 .123bo.com
 .123boligang.com
+.123cha.com
 .123clouddisk.com
 .123clouddrive.net
 .123du.cc
@@ -1519,11 +1546,13 @@
 .123fh.com
 .123haitao.com
 .123haiwai.com
+.123hala.com
 .123hao.com
 .123huaiyun.com
 .123juzi.com
 .123kanfang.com
 .123langlang.com
+.123lm.com
 .123meiyan.com
 .123menpiao.com
 .123nice.net
@@ -1550,6 +1579,7 @@
 .125180.com
 .12530.com
 .12533.com
+.1254225.com
 .1256789.xyz
 .12580.com
 .12580.tv
@@ -1597,6 +1627,7 @@
 .12sporting.com
 .12yao.com
 .12ym.com
+.12zayb.com
 .13.gs
 .130.org
 .130014.xyz
@@ -1618,6 +1649,7 @@
 .1330.net
 .1332vp.com
 .133300.com
+.1335273.com
 .13377608388.com
 .13384.com
 .133998.com
@@ -1651,6 +1683,7 @@
 .137365.com
 .1374.com
 .137542.club
+.1377.com
 .13793085458.com
 .13793277711.com
 .137home.com
@@ -1703,6 +1736,7 @@
 .143614.xyz
 .14498.com
 .1451cn.com
+.14590562.com
 .146368.com
 .14776ac8e1022.beer
 .148-law.com
@@ -1716,6 +1750,7 @@
 .14ygame.com
 .150100.com
 .150170.com
+.1503.net
 .150cn.com
 .151.hk
 .1510game.com
@@ -1737,6 +1772,7 @@
 .153.com
 .15311223344.com
 .153332.xyz
+.153532.com
 .15426.org
 .1545ts.com
 .154800.com
@@ -1765,6 +1801,8 @@
 .15ms.com
 .15scsc.com
 .15sn.com
+.15tianqi.com
+.15tqj.com
 .15tqw.com
 .15wkd6i45lq3.com
 .15xdd.com
@@ -1840,6 +1878,7 @@
 .16587.com
 .165image.com
 .165image.vip
+.165tchuang.com
 .165zhuji.com
 .166.com
 .166.net
@@ -1849,6 +1888,7 @@
 .1665213d91017.beer
 .1666.com
 .1668.net
+.16688.store
 .1668hk.com
 .166cai.com
 .166cdn.com
@@ -1932,6 +1972,7 @@
 .170hi.com
 .170mv.com
 .170tao.com
+.170yy.com
 .171026.com
 .17167.com
 .17173-inc.com
@@ -1950,7 +1991,9 @@
 .1718world.com
 .171tax.com
 .171win.net
+.172.com
 .17207.com
+.17227877.com
 .17293879b10261.beer
 .172haoka.vip
 .172l.com
@@ -2077,6 +2120,7 @@
 .17gaoda.com
 .17getfun.com
 .17golang.com
+.17gouwuba.com
 .17guagua.com
 .17gwx.com
 .17hc.com
@@ -2260,6 +2304,7 @@
 .18837331771.com
 .18856.com
 .1888.com.mo
+.188api.com
 .188bifen.com
 .188bio.com
 .188cdn.com
@@ -2272,6 +2317,7 @@
 .188yd.com
 .189002.com
 .1892139.com
+.18927710.com
 .18937777777.com
 .18999666.xyz
 .189che.com
@@ -2361,11 +2407,13 @@
 .198503.xyz
 .198526.com
 .1985qg.com
+.19869.com
 .1987619.com
 .1987cn.com
 .1987yp.com
 .1988.tv
 .19888.tv
+.198game.com
 .198game.net
 .1990i.com
 .199238.vip
@@ -2461,6 +2509,7 @@
 .1haitun.com
 .1hangye.com
 .1haogu.com
+.1haosuo.com
 .1hkt.com
 .1hourlife.com
 .1hshop.com
@@ -2487,9 +2536,12 @@
 .1kx.me
 .1kxun.com
 .1kyx.com
+.1l1.cc
+.1lan.tv
 .1law.vip
 .1liantu.com
 .1ljx.com
+.1look.tv
 .1lou.com
 .1lzs.com
 .1m.net
@@ -2504,6 +2556,7 @@
 .1mjz.com
 .1mmed.com
 .1more.com
+.1mpi.com
 .1ms.run
 .1mushroom.com
 .1mutian.com
@@ -2515,9 +2568,12 @@
 .1nongjing.com
 .1note.life
 .1nyz.com
+.1o057bolbb.com
 .1o1o.xyz
+.1o26.com
 .1otprlm.com
 .1paibao.net
+.1panel.dev
 .1plas.com
 .1pm2.com
 .1ppt.com
@@ -2528,9 +2584,12 @@
 .1qirun.com
 .1qishu.com
 .1qit.com
+.1qwe3r.com
 .1r0zwootq4.com
 .1r1g.com
 .1renshi.com
+.1rtb.com
+.1rtb.net
 .1safety.cc
 .1sapp.com
 .1shangbiao.com
@@ -2558,6 +2617,7 @@
 .1w1w314c71.com
 .1wang.com
 .1wxyun.com
+.1x3x.com
 .1xinzulin.com
 .1xmb.com
 .1y.com
@@ -2569,8 +2629,10 @@
 .1ycdn.com
 .1yd.me
 .1ydt.com
+.1yes9.com
 .1yinian.com
 .1ysh.com
+.1ytao.com
 .1yunhui.com
 .1yyg.com
 .1zhangdan.com
@@ -2594,12 +2656,15 @@
 .2000new.com
 .2000y.net
 .20021002.xyz
+.200218.com
 .2003996ab2b800ac.com
 .2003n.com
+.2005net.net
 .2006q.com
 .20087.com
 .2008php.com
 .2008zwe.com
+.20091222.com
 .200call.com
 .200wan.com
 .200y.com
@@ -2629,6 +2694,7 @@
 .20240828.xyz
 .2024qq.com
 .2025.net
+.202m.com
 .202wan.com
 .2048ai.net
 .2048sj.com
@@ -2644,11 +2710,13 @@
 .20on.com
 .20planet.com
 .20qu.com
+.20wx.com
 .20xs.org
 .20xue.com
 .20xy.cc
 .20z.com
 .21-sun.com
+.210189.com
 .210997.com
 .210z.com
 .2113.com
@@ -2733,8 +2801,10 @@
 .21jingji.com
 .21js.com
 .21kan.com
+.21kk.cc
 .21ks.net
 .21kunpeng.com
+.21kyj.com
 .21ld.com
 .21maoyi.com
 .21mcu.com
@@ -2759,6 +2829,9 @@
 .21tyn.com
 .21uv.com
 .21van.com
+.21vbc.com
+.21vbluecloud.com
+.21vbluecloud.net
 .21viacloud.com
 .21vianet.com
 .21voa.com
@@ -2813,6 +2886,7 @@
 .2288116ab4.shop
 .2288job.com
 .228job.com
+.228tuchuang.com
 .229.com
 .2295.com
 .2298.com
@@ -2829,6 +2903,7 @@
 .22n.com
 .22net.com
 .22plc.com
+.22ppt.com
 .22pq.com
 .22tianbo.com
 .22tj.com
@@ -2858,12 +2933,16 @@
 .233netpre.com
 .233netpro.com
 .233py.com
+.233wo.com
 .233xyx.com
 .2344.com
+.2345.cc
+.2345.com
 .2345.gd
 .2345.net
 .23456789.xyz
 .23456v.com
+.2345at.com
 .2345cdn.com
 .2345cdn.net
 .2345download.com
@@ -2897,6 +2976,7 @@
 .23du.com
 .23img.com
 .23job.net
+.23kmm.com
 .23ks.com
 .23luke.com
 .23mofang.com
@@ -2922,6 +3002,7 @@
 .246b35da610272.beer
 .246ys.com
 .248.com
+.2481e.com
 .248ker.com
 .248xyx.com
 .249m.com
@@ -2948,6 +3029,7 @@
 .251400.com
 .2523.com
 .25285577.com
+.2529.com
 .253.com
 .25395.vip
 .253952.com
@@ -2957,6 +3039,7 @@
 .255616.com
 .25565.net
 .2559e5f081017.beer
+.25662zubo23739.com
 .256app.com
 .256cha.com
 .25752.com
@@ -2967,6 +3050,7 @@
 .258fuwu.com
 .258jrs.com
 .258sd.com
+.258zw.com
 .25992.com
 .25az.com
 .25dddaa6f10261.beer
@@ -2974,6 +3058,8 @@
 .25dx.com
 .25fe391eb68e3f9c.com
 .25game.com
+.25kf.com
+.25ku.com
 .25mao.com
 .25nc.com
 .25pp.com
@@ -3006,7 +3092,9 @@
 .264006.com
 .264321.com
 .264400.com
+.264788.xyz
 .265.com
+.26531313.com
 .26582.vip
 .26595.com
 .265g.com
@@ -3104,6 +3192,7 @@
 .29c385dc5e75af06.com
 .29dnue.com
 .29nh.com
+.29wjns.com
 .29xf.com
 .2a965464310251.beer
 .2agi.net
@@ -3162,6 +3251,7 @@
 .2fda37d4c10292.beer
 .2gdt.com
 .2gei.com
+.2google.com
 .2haha.com
 .2haitao.com
 .2handsmt.com
@@ -3216,6 +3306,7 @@
 .2sonar.com
 .2sx.net
 .2t58.com
+.2te.com
 .2tianxin.com
 .2tt.net
 .2tubaobao.xyz
@@ -3265,6 +3356,7 @@
 .3016.com
 .301688.com
 .301mba.com
+.301pk.com
 .3023.com
 .302423a641021.beer
 .30583a8b910261.beer
@@ -3391,6 +3483,8 @@
 .3234.com
 .3235587.com
 .3237.com
+.324.com
+.32414.com
 .32495fe5f11042.beer
 .325802.net
 .3259.com
@@ -3440,4 +3534,16 @@
 .333333.org
 .3335665.com
 .33360.com
+.3336637.com
+.3336639.com
+.3336653.com
+.3336657.com
 .333666999.club
+.3336670.com
+.3336672.com
+.3336673.com
+.3336683.com
+.3336691.com
+.3337706.com
+.3337723.com
+.3337726.com

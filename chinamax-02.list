@@ -1,10 +1,22 @@
-# ChinaMaxNoIP_Domain split 2/32
-# Source: blackmatrix7/ios_rule_script (2026-10-28)
-.3336683.com
-.3337726.com
+# CN domain split 2/32 updated 2026-12-27
+# Sources: MetaCubeX/meta-rules-dat geosite cn (daily) + blackmatrix7 ChinaMaxNoIP (2026-10-28)
+.3337729.com
+.3337735.com
+.3337736.com
+.3337738.com
+.3337739.com
+.3337751.com
 .3337756.com
+.3337765.com
+.3337780.com
+.3337781.com
 .3337782.com
+.3337783.com
+.3337785.com
 .33380xl.com
+.3338808.com
+.3338863.com
+.3338877.com
 .333915.com
 .3339999.net
 .3339auto.com
@@ -18,6 +30,8 @@
 .333job.com
 .333ku.com
 .333rh.com
+.333wan.com
+.33442805.com
 .334433.xyz
 .3344u.com
 .334837632.xyz
@@ -25,6 +39,7 @@
 .3356666.com
 .3359.com
 .33591.com
+.336.com
 .3361.com
 .3366.com
 .3366.net
@@ -38,6 +53,7 @@
 .3387.com
 .338888.net
 .3389dh.com
+.3393.com
 .33988.net
 .33aml.com
 .33app.net
@@ -69,6 +85,7 @@
 .34580.com
 .345huishou.com
 .345idc.com
+.34619481.com
 .3464.com
 .346888.com
 .346g4247o9.world
@@ -124,6 +141,7 @@
 .35go.net
 .35inter.com
 .35jk.com
+.35kds.com
 .35lz.com
 .35nic.com
 .35pic.com
@@ -137,6 +155,7 @@
 .360-jr.com
 .360.com
 .360.net
+.3600.com
 .3600.net
 .3600d.com
 .360114.com
@@ -148,6 +167,7 @@
 .360adlab.com
 .360adlab.net
 .360adlab.org
+.360ads.com
 .360aiyi.com
 .360anyu.com
 .360boclub.com
@@ -204,6 +224,7 @@
 .360hyzj.com
 .360ic.com
 .360imgcdn.com
+.360in.com
 .360insurancemall.com
 .360jianzhu.com
 .360jie.com
@@ -211,6 +232,7 @@
 .360jq.com
 .360jrjietiao.com
 .360jrkt.com
+.360kaixin.com
 .360kan.com
 .360kcsj.com
 .360kj.net
@@ -223,11 +245,13 @@
 .360lj.com
 .360lnk.com
 .360loushi.com
+.360luxiang.com
 .360midi.com
 .360mkt.com
 .360os.com
 .360panyun.com
 .360panyun.net
+.360pethome.com
 .360powder.com
 .360qc.com
 .360qd.com
@@ -322,6 +346,7 @@
 .363u.com
 .364000.com
 .365.hk
+.36500.com
 .36500.net
 .365128.com
 .365135.com
@@ -350,6 +375,7 @@
 .365diandao.com
 .365digitalonline.com
 .365ditu.com
+.365dmp.com
 .365editor.com
 .365eme.com
 .365essay.com
@@ -442,6 +468,7 @@
 .36aw.com
 .36dianping.com
 .36dj.com
+.36dm.club
 .36dong.com
 .36hjob.com
 .36jr.com
@@ -466,6 +493,7 @@
 .37201.com
 .3721.vip
 .3721520.com
+.3721zh.com
 .3722.com
 .37274.com
 .372951b2210301.beer
@@ -473,6 +501,7 @@
 .3733game.com
 .3737.com
 .3737k.com
+.373979.cc
 .373a5e2a6f8a3f9a.com
 .373c0f3771021.beer
 .373f.com
@@ -486,6 +515,7 @@
 .379.com
 .37937.com
 .3794b0fa67e5f83b.com
+.3798.com
 .379art.com
 .379bst.com
 .37a15fd3b16897ba.com
@@ -493,6 +523,7 @@
 .37bjw.com
 .37cbca02a1019.beer
 .37cos.com
+.37cs.com
 .37cu.com
 .37dh.com
 .37game2.com
@@ -500,12 +531,16 @@
 .37gogo.com
 .37hr.com
 .37k.com
+.37kx1.com
 .37laboratory.com
 .37med.com
 .37pps.com
+.37rk0rihje.com
+.37see.com
 .37swan.com
 .37tang.com
 .37tgy.com
+.37wan.com
 .37wan.net
 .37wan.one
 .37wanimg.com
@@ -569,6 +604,7 @@
 .394afb34a1020.beer
 .39507037133f.icu
 .39655.com
+.3975.com
 .3975ad.com
 .3975ad.xyz
 .3975app.com
@@ -595,6 +631,7 @@
 .39jks.com
 .39kan.com
 .39meitu.com
+.39mob.com
 .39nj8382uq.com
 .39shubao.com
 .39shuwu.com
@@ -627,6 +664,7 @@
 .3c6a1a5d01015.beer
 .3c9035c3bd9e7599.com
 .3cf6c871511032.beer
+.3cfood.com
 .3chongmen.com
 .3conline.com
 .3cpp.org
@@ -675,6 +713,7 @@
 .3dtank.com
 .3dwebyx.com
 .3dwhere.com
+.3dwwwgame.com
 .3dxt.com
 .3e.net
 .3e1f90ccd1016.beer
@@ -707,10 +746,12 @@
 .3gdisk.com
 .3glasses.com
 .3gmfw.com
+.3gmimo.com
 .3gogogo.com
 .3gpk.net
 .3gqqw.com
 .3gsou.com
+.3gu.com
 .3gwoool.com
 .3gxk.net
 .3h.com
@@ -756,6 +797,7 @@
 .3nbb.com
 .3nfood.com
 .3ny8.com
+.3p8801.co
 .3piaochong.com
 .3png.com
 .3polar.com
@@ -878,6 +920,7 @@
 .4007123123.com
 .4007777958.com
 .4008-197-197.com
+.4008-517-517.cn
 .4008000000.com
 .4008005216.com
 .4008075595.com
@@ -901,6 +944,7 @@
 .4009515151.com
 .400980.com
 .4009991000.com
+.4009997658.com
 .400cx.com
 .400dianhua.com
 .400gb.com
@@ -942,6 +986,7 @@
 .4132c3c4011021.beer
 .413cd5ac210291.beer
 .413xkyd.com
+.41563901.com
 .416548ebbf96c1b9.com
 .41739b0aa10301.beer
 .417628.org
@@ -969,6 +1014,7 @@
 .4243.net
 .425yx.com
 .426.ltd
+.426g.com
 .42736c12558acabf.com
 .4275.com
 .429006.com
@@ -986,6 +1032,7 @@
 .4355.com
 .43578.com
 .436400.com
+.43645202.com
 .4366.com
 .4366aa.com
 .4366ga.com
@@ -1111,6 +1158,7 @@
 .4765.com
 .47787.com
 .4779.com
+.477zw3.com
 .47819.com
 .478bc6c1c10301.beer
 .47964154c11021.beer
@@ -1124,6 +1172,7 @@
 .480.cc
 .480.hk
 .4805555.com
+.480image.com
 .48251413f10281.beer
 .48267.com
 .4846.com
@@ -1165,6 +1214,7 @@
 .49ko.com
 .49r5eoqrd2.com
 .49vps.com
+.49wanwan.com
 .49xia.com
 .49you.com
 .49yu.com
@@ -1215,6 +1265,7 @@
 .4glte.org
 .4gqp.com
 .4gtoefl.com
+.4h44.com
 .4h6s.com
 .4hgame.com
 .4hii.net
@@ -1228,9 +1279,11 @@
 .4kgood.com
 .4kgou.com
 .4kya.com
+.4kzn.cc
 .4lzr.com
 .4ndwc.com
 .4o.org
+.4paradigm.com
 .4pis.com
 .4pnt.com
 .4portun.com
@@ -1253,6 +1306,7 @@
 .4xiaoshuo.info
 .4xiaoshuo.org
 .4xseo.com
+.4xvr.net
 .4xx.me
 .4y4.net
 .4ye.cc
@@ -1305,14 +1359,17 @@
 .508mallsys.com
 .508sys.com
 .50970.com
+.50bang.org
 .50bangzh.com
 .50cnnet.com
 .50pk.com
 .50sht.com
+.50union.com
 .50vm.com
 .50xiao.com
 .50yc.com
 .50yu.com
+.50zera.com
 .50zw.co
 .50zw.com
 .50zw.net
@@ -1320,6 +1377,7 @@
 .51-jia.com
 .51-visa.com
 .51.com
+.51.la
 .51.net
 .5100.net
 .51015kid.shop
@@ -1345,6 +1403,7 @@
 .5120bb.com
 .51230.com
 .51234g7.com
+.51240.com
 .51298888.com
 .512test.com
 .512wx.com
@@ -1410,15 +1469,18 @@
 .51864.com
 .51870.com
 .5188.com
+.518ad.com
 .518doc.com
 .518h48fwg6.com
 .518yp.com
+.519397.com
 .51969.com
 .51985.net
 .5199.cc
 .5199.com
 .5199yx.com
 .51a.co
+.51ads.com
 .51aiclk.com
 .51aimei.com
 .51aiwan.com
@@ -1573,7 +1635,9 @@
 .51gjj.com
 .51gonggui.com
 .51goods.vip
+.51google.com
 .51gouke.com
+.51gpt.com
 .51gran.com
 .51grb.com
 .51grfy.com
@@ -1641,6 +1705,7 @@
 .51jobapp.com
 .51jobcdn.com
 .51jobdns.com
+.51jqs.com
 .51js.com
 .51jt.com
 .51jucaimi.com
@@ -1653,6 +1718,7 @@
 .51kanmanhua.com
 .51kanong.com
 .51kaola.net
+.51kaowang.com
 .51kehui.com
 .51kids.com
 .51kik.com
@@ -1663,6 +1729,7 @@
 .51kufei.com
 .51kywang.com
 .51la.ink
+.51la.net
 .51labour.com
 .51laibei.com
 .51laiqiang.com
@@ -1674,6 +1741,7 @@
 .51lesheng.com
 .51lg.com
 .51lingji.com
+.51link.com
 .51liucheng.com
 .51losangeles.com
 .51lstt.com
@@ -1804,6 +1872,7 @@
 .51suitui.com
 .51sutong.com
 .51sytx.com
+.51taifu.com
 .51talk.com
 .51talkenglish.com
 .51tanbao.com
@@ -1906,14 +1975,17 @@
 .51xuexiaoyi.com
 .51xxsp.com
 .51y5.com
+.51y5.net
 .51yabei.com
 .51yajk.com
 .51yanwang.com
+.51yes.com
 .51yey.com
 .51yhdai.com
 .51yidun.com
 .51yilu.com
 .51yip.com
+.51yipei.com
 .51ykb.com
 .51ym.me
 .51ymxc.com
@@ -1947,6 +2019,7 @@
 .51zjedu.com
 .51zjxm.com
 .51zmt.net
+.51zmt.top
 .51znt.com
 .51znyx.com
 .51zr.com
@@ -2020,6 +2093,7 @@
 .52419.net
 .524399game.com
 .525.life
+.5251.net
 .5251yx.com
 .52524118.com
 .5252b.com
@@ -2045,9 +2119,12 @@
 .528529.com
 .52892.com
 .528day.com
+.5293.com
+.529650.xyz
 .52969.com
 .52ai.com
 .52ali88.com
+.52alipay.com
 .52aoteman.com
 .52appok.com
 .52asus.com
@@ -2231,6 +2308,7 @@
 .52xie.com
 .52xitong.com
 .52xiuxian.com
+.52xiyou.com
 .52xsj.com
 .52xuexi.net
 .52xz.com
@@ -2280,6 +2358,7 @@
 .5385s.com
 .53920.net
 .539831.vip
+.5399.com
 .53af08566e5d84ef.com
 .53ai.com
 .53dns.com
@@ -2289,6 +2368,7 @@
 .53info.com
 .53inside.com
 .53iq.com
+.53kf.com
 .53miji.com
 .53museum.org
 .53nic.com
@@ -2320,6 +2400,7 @@
 .545c.com
 .546709.cc
 .5467b.vip
+.54684661.com
 .5499.com
 .5499ok.com
 .54ak.com
@@ -2332,6 +2413,7 @@
 .54im.com
 .54jkw.com
 .54job.com
+.54kefu.net
 .54ks.com
 .54lol.com
 .54maimai.com
@@ -2349,6 +2431,7 @@
 .54yuqing.com
 .55.cc
 .55.com
+.55.la
 .5500w.com
 .550400.com
 .550416.com
@@ -2379,8 +2462,10 @@
 .5566596.com
 .5566752.com
 .5566975.com
+.5566ua.com
 .556z.com
 .557.net
+.55726zubo56686.com
 .55749.net
 .5577.com
 .5577169.com
@@ -2452,6 +2537,7 @@
 .5648.cc
 .56506666.com
 .5654.com
+.565882.com
 .56597.vip
 .566job.com
 .566zhibo.com
@@ -2522,6 +2608,7 @@
 .57273vy9x0.com
 .57357.vip
 .574e313cc10272.beer
+.57573zubo36833.com
 .576.com
 .57608.com
 .57648.com
@@ -2581,6 +2668,7 @@
 .588fb105cf2606b5.com
 .588ku.com
 .588tao.com
+.588yw.com
 .588z.com
 .58976ghg.com
 .5898yun.com
@@ -2630,6 +2718,7 @@
 .58q8.com
 .58shangban.com
 .58supin.com
+.58tg.com
 .58trz.com
 .58uxd.com
 .58wan.com
@@ -2687,6 +2776,7 @@
 .5959540.com
 .59598.com
 .595dlxzbanone.com
+.595image.com
 .595image.vip
 .595led.com
 .597.com
@@ -2775,9 +2865,11 @@
 .5eaf8fd6c1024.beer
 .5earena.com
 .5earenacdn.com
+.5enhjla7z.com
 .5eplay.com
 .5eplaycdn.com
 .5er0.com
+.5etv.com
 .5etz.com
 .5ewin.com
 .5f28dfaae1016.beer
@@ -2802,7 +2894,9 @@
 .5gzm.net
 .5h.com
 .5had0w.com
+.5hffr1p22j.com
 .5hoom.com
+.5hte21mz.com
 .5i.com
 .5i366.com
 .5i591.com
@@ -2857,6 +2951,7 @@
 .5iyoule.com
 .5iyq.com
 .5iyuyan.com
+.5j.com
 .5jingcai.com
 .5jinzhishu.com
 .5jjdw.com
@@ -2884,6 +2979,7 @@
 .5pb.net
 .5pk.com
 .5plus1.net
+.5pub.com
 .5q.com
 .5qwan.com
 .5qzone.net
@@ -2929,6 +3025,7 @@
 .5w5.com
 .5w5w.com
 .5waihui.com
+.5wapp.com
 .5web.site
 .5wx.org
 .5wxw.com
@@ -2986,14 +3083,18 @@
 .60593.com
 .605dns.com
 .605zy.co
+.60601826.com
 .60606161.com
+.60608787.com
 .60623.org
 .6066888.com
 .606b558d310281.beer
+.6071.com
 .6073168.com
 .608.vip
 .6080d.com
 .60951.my
+.609999.xyz
 .60dj.com
 .60kan.com
 .60mil.com
@@ -3006,8 +3107,10 @@
 .61029.com
 .6104.tv
 .6112.com
+.61165.com
 .611qk.com
 .611res.com
+.612.com
 .6122cec31dfe86dd.com
 .612345.com
 .612459.com
@@ -3015,6 +3118,7 @@
 .61611.net
 .6164.com
 .61658.com
+.61677.com
 .6168511.com
 .6169966.com
 .616pic.com
@@ -3102,6 +3206,7 @@
 .641.com
 .642online.com
 .64365.com
+.644446.com
 .64504.com
 .6453.net
 .64538.net
@@ -3155,6 +3260,7 @@
 .66168.net
 .6617.com
 .66173yx.com
+.66298845.com
 .662city.com
 .66301cc.com
 .6633102.com
@@ -3206,6 +3312,7 @@
 .6677cq.com
 .667f46342ace5437.com
 .66825.com
+.668559.com
 .6686.com
 .6686a9.com
 .6686x5.com
@@ -3241,6 +3348,7 @@
 .669zw.com
 .66brl.com
 .66call.com
+.66cn.com
 .66ds.net
 .66han.com
 .66huigo.com
@@ -3281,6 +3389,7 @@
 .67.com
 .67017.com
 .670e13a8f11042.beer
+.6711.com
 .6711img.com
 .671992tc08.com
 .672m1z9ogj.world
@@ -3295,6 +3404,7 @@
 .6787.com
 .67876.com
 .6788888.net
+.6789.net
 .6789g.com
 .6789sm.com
 .678cn.com
@@ -3322,6 +3432,7 @@
 .682.com
 .68211.com
 .6822.com
+.68287zubo85737.com
 .682ff8a9c89d5d88.com
 .6840011.com
 .6844.com
@@ -3363,6 +3474,7 @@
 .692657.com
 .693.com
 .6934.net
+.693836.com
 .693975.com
 .69478.com
 .695157.com
@@ -3399,6 +3511,7 @@
 .6an8.com
 .6api.net
 .6apt.com
+.6apzfdx.com
 .6b1813f5210261.beer
 .6b3b.com
 .6bac9d15d10271.beer
@@ -3410,6 +3523,7 @@
 .6cnzz.com
 .6d4d5.com
 .6d4g.com
+.6d63d3.com
 .6d7d.com
 .6dan.com
 .6dbx.com
@@ -3432,12 +3546,4 @@
 .6fcsj.com
 .6fe7c9d291017.beer
 .6ff6313e475a7a32.com
-.6g5fd1a.com
-.6gh4.com
-.6ght.com
-.6gz6h1ze8r.com
-.6h979.com
-.6hgame.com
-.6hudong.com
-.6huo.com
-.6hwan.com
+.6fm4dcpj31.com

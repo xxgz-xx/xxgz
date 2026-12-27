@@ -1,5 +1,19 @@
-# ChinaMaxNoIP_Domain split 32/32
-# Source: blackmatrix7/ios_rule_script (2026-10-28)
+# CN domain split 32/32 updated 2026-12-27
+# Sources: MetaCubeX/meta-rules-dat geosite cn (daily) + blackmatrix7 ChinaMaxNoIP (2026-10-28)
+.zhikaowangxiao.net
+.zhiketong.com
+.zhiketong.net
+.zhikexun.com
+.zhikongyangpin.com
+.zhikuai.com
+.zhikubao.net
+.zhilandaren.com
+.zhilehuo.com
+.zhileiqiye.com
+.zhilepin.com
+.zhilian-nb.com
+.zhilian.com
+.zhilian.host
 .zhilianghui.com
 .zhiliangren.com
 .zhilianiot.com
@@ -7,6 +21,8 @@
 .zhiliaocaibao.com
 .zhiliaoke.com
 .zhilidata.com
+.zhiling.pw
+.zhilingshidai.com
 .zhilingshop.com
 .zhilitraffic.com
 .zhilongtech.com
@@ -22,6 +38,7 @@
 .zhimei.com
 .zhimeibot.com
 .zhimeigouwu.com
+.zhimengad.com
 .zhimengdaren.com
 .zhimg.com
 .zhimi.com
@@ -173,6 +190,7 @@
 .zhizhuyx.com
 .zhizihuan.com
 .zhizihuan.net
+.zhiziyun.com
 .zhizugz.com
 .zhizunbo.com
 .zhizundun.com
@@ -246,6 +264,7 @@
 .zhongchebaolian.com
 .zhongchewuliu.com
 .zhongchouke.com
+.zhongchouyan.com
 .zhongchuang365.com
 .zhongda021.com
 .zhongdajc.com
@@ -316,6 +335,7 @@
 .zhongkaiedu.com
 .zhongkao.com
 .zhongkaohelp.com
+.zhongkaowu.com
 .zhongkecn.com
 .zhongkeguan.com
 .zhongkekc.com
@@ -383,6 +403,7 @@
 .zhongtaitrust.com
 .zhongtefamen.com
 .zhongtieyintong.com
+.zhongtmz.com
 .zhongtong.com
 .zhongtongshe.com
 .zhongtou.co
@@ -406,6 +427,7 @@
 .zhongxiaoyl.com
 .zhongxingglove.com
 .zhongxinkeji.vip
+.zhongxinlm.com
 .zhongxinwei.net
 .zhongxinzhongxue.com
 .zhongxisunve.com
@@ -501,6 +523,7 @@
 .zhouyou360.com
 .zhouyouji.world
 .zhouzhuang.net
+.zhoz.com
 .zhpca.com
 .zhpecc.com
 .zhqgtjxh.com
@@ -539,6 +562,8 @@
 .zhuangjiba.com
 .zhuangjidiy.com
 .zhuangjinshanhe.com
+.zhuangjitang.com
+.zhuangjizhuli.net
 .zhuangkou.com
 .zhuangku.com
 .zhuangpeitu.com
@@ -598,8 +623,11 @@
 .zhufangdianping.com
 .zhuge.com
 .zhuge888.com
+.zhugeapi.com
+.zhugeapi.net
 .zhugeculture.com
 .zhugefang.com
+.zhugeio.com
 .zhugejianzhi.com
 .zhugexuetang.com
 .zhuhai-holitel.com
@@ -842,6 +870,7 @@
 .zhzpjt.com
 .zhzxin.com
 .zhzyw.com
+.zhzzx.com
 .zi-maoqu.com
 .zi0.cc
 .zi15.com
@@ -863,6 +892,7 @@
 .zichanbangmai.com
 .zichanjie.com
 .zichen.zone
+.zichenit.com
 .zicini.com
 .zicp.fun
 .zicp.vip
@@ -897,6 +927,7 @@
 .zijieapi.net
 .zijiecdn.com
 .zijiecdn.net
+.zijiedj.com
 .zijieimg.com
 .zijieimg.net
 .zijietiaodong.com
@@ -1018,6 +1049,7 @@
 .ziyanmm.com
 .ziyaokj.com
 .ziye66.com
+.ziye8.com
 .ziyexing.com
 .ziyi-health.com
 .ziyimall.com
@@ -1615,6 +1647,7 @@
 .zjxindongyang.com
 .zjxindu.com
 .zjxinghe.com
+.zjxingyun.xin
 .zjxinyun.com
 .zjxjrc.com
 .zjxlmb.com
@@ -1766,6 +1799,7 @@
 .zl99.org
 .zlbaba.com
 .zlbagx.com
+.zlbkj.com
 .zlca.org
 .zlcool.com
 .zldatas.com
@@ -1803,6 +1837,7 @@
 .zlm4.com
 .zlmlt.com
 .zlnewlife.com
+.zlongad.com
 .zlongame.com
 .zlook.com
 .zlprc.com
@@ -1827,6 +1862,7 @@
 .zlwlhse.com
 .zlx.com
 .zlxiang.com
+.zlxy.net
 .zlyahuawang.com
 .zlygjzx.com
 .zlygu.com
@@ -1886,6 +1922,7 @@
 .zmnxbc.com
 .zmobuy.com
 .zmpal.com
+.zmqdez.ru
 .zmqh.com
 .zmqmt.com
 .zmren.com
@@ -2001,6 +2038,7 @@
 .zol.com
 .zollty.com
 .zoloz.net
+.zoly.tech
 .zomanbio.com
 .zomsky.com
 .zon100.com
@@ -2040,8 +2078,10 @@
 .zongyiphone.com
 .zongyixun.com
 .zonhen.com
+.zonlihome.com
 .zonsengroup.com
 .zonsenmotor.com
+.zonst.com
 .zonta-suzhou.com
 .zontes.com
 .zoocer.com
@@ -2057,7 +2097,9 @@
 .zoomlion.com
 .zoomwo.com
 .zoopda.com
+.zoosnet.net
 .zoossoft.com
+.zoossoft.net
 .zoot.plus
 .zootope.ink
 .zooyoo.cc
@@ -2101,11 +2143,13 @@
 .zp.do
 .zp005.com
 .zp0716.com
+.zp0737.com
 .zp114.net
 .zp365.com
 .zp515.com
 .zparking-tech.com
 .zpascal.net
+.zpath.vip
 .zpb365.com
 .zpc-cn.com
 .zpcdi.com
@@ -2280,6 +2324,7 @@
 .zsjdxh.org
 .zsjjob.com
 .zsjuchuang.com
+.zsjxwj.com
 .zsjz.com
 .zskoubei.com
 .zsksdw.com
@@ -2312,6 +2357,7 @@
 .zstack.org
 .zstatic.net
 .zstaticcdn.com
+.zstextil.com
 .zsthk.com
 .zstime.com
 .zstled.com
@@ -2402,6 +2448,7 @@
 .ztmao.com
 .ztmvip.com
 .ztn.com
+.ztna-dingtalk.com
 .ztnews.net
 .ztno.com
 .ztnwork.com
@@ -2493,6 +2540,7 @@
 .zui88.com
 .zuiaixs.net
 .zuibook.com
+.zuiceshi.net
 .zuicool.com
 .zuidaima.com
 .zuidazym3u8.com
@@ -2525,6 +2573,7 @@
 .zuiyou.tv
 .zuiyouxi.com
 .zuizhifu.com
+.zuizhinan.com
 .zuji360.com
 .zujiant.com
 .zujingpai.com
@@ -2605,6 +2654,7 @@
 .zupulu.com
 .zuqiuba.com
 .zuqiuba.net
+.zuqiuju.com
 .zusan.com
 .zushouji.com
 .zushoushou.com
@@ -2638,6 +2688,7 @@
 .zw69.com
 .zw885.com
 .zwads.com
+.zway.top
 .zwayoptik.com
 .zwaztizp.com
 .zwbdata.com
@@ -2726,6 +2777,7 @@
 .zxfwgj.com
 .zxgcloud.com
 .zxgj56.com
+.zxgjw.com
 .zxgongshui.com
 .zxgroup.com
 .zxgstock.com
@@ -2766,14 +2818,17 @@
 .zxnic.net
 .zxnrh.com
 .zxoid.com
+.zxp7.cc
 .zxpcloud.com
 .zxpec.com
 .zxpmq.com
 .zxqfjt.com
 .zxqg.com
+.zxrtb.com
 .zxsauto.com
 .zxshe.com
 .zxsmd.com
+.zxstech.com
 .zxstyl.com
 .zxswjx.com
 .zxsx.org
@@ -2785,6 +2840,7 @@
 .zxttax.com
 .zxtw168.com
 .zxw1.com
+.zxw51.com
 .zxwcbj.com
 .zxwcm.com
 .zxwindow.com
@@ -2895,6 +2951,7 @@
 .zymc1.com
 .zymkcdn.com
 .zymkshop.com
+.zymls.com
 .zyms8.me
 .zyoffice.com
 .zyoo.net
@@ -2902,9 +2959,11 @@
 .zyou100.com
 .zyoulun.com
 .zypharm.com
+.zypiaojia.com
 .zyplayer.com
 .zyq.today
 .zyq366.com
+.zyqcyl.com
 .zyqjg.com
 .zyqjs.com
 .zyrack-china.com
@@ -2938,6 +2997,7 @@
 .zyxintuo.com
 .zyxmmovie.com
 .zyxr.com
+.zyxwvutsrqpo.com
 .zyxxlyg.com
 .zyxyfy.com
 .zyxzyyy.com
@@ -2955,6 +3015,7 @@
 .zyzw.com
 .zz-hh.com
 .zz-invest.com
+.zz.bdstatic.com
 .zz.ci
 .zz123456789.xyz
 .zz2z.com
@@ -2966,6 +3027,7 @@
 .zz91.com
 .zz96269.com
 .zz9ivb.com
+.zzad.com
 .zzairport.com
 .zzay.net
 .zzbaike.com
@@ -2984,6 +3046,7 @@
 .zzcjby.com
 .zzcjxy.com
 .zzclass.com
+.zzcmjn.com
 .zzcomm.com
 .zzcrcgas.com
 .zzd.pub
@@ -3003,6 +3066,7 @@
 .zzfly.net
 .zzfreshair.com
 .zzfriend.com
+.zzfxfz.com
 .zzgcjyzx.com
 .zzgdapp.com
 .zzgeli.net
@@ -3034,6 +3098,7 @@
 .zzkjgy.com
 .zzkk.cc
 .zzksjx.com
+.zzlcjj.xyz
 .zzlgxy.net
 .zzlinggong.com
 .zzliot.com
@@ -3053,6 +3118,7 @@
 .zznah001.com
 .zznst.com
 .zznyy.com
+.zzomd.com
 .zzprotect.com
 .zzptech.com
 .zzpzh.com
@@ -3144,6 +3210,7 @@
 .zzyyds.com
 .zzyyrl.com
 .zzz4.com
+.zzzcaculator.top
 .zzzdm.com
 .zzzfgjj.com
 .zzzglby.com
@@ -3176,9 +3243,14 @@
 6.mms.vlog.xuite.net
 a.xttv.top
 abclive2-lh.akamaihd.net
+account-cn.alibabacloud.com
 activate.activation-v2.kaspersky.com
 activation-v2.kaspersky.com
 admob-cn.com
+ads3-normal-hl.zijieapi.com
+ads3-normal.zijieapi.com
+ads5-normal-hl.zijieapi.com
+ads5-normal.zijieapi.com
 aka-amd-njpwworld-hls-enlive.akamaized.net
 alibaba.cdn.steampipe.steamcontent.com
 aljazeera-eng-hd-live.hls.adaptive.level3.net
@@ -3188,7 +3260,9 @@ amdlive-ch03.ctnd.com.edgesuite.net
 amdlive.ctnd.com.edgesuite.net
 analytics.strava.com
 antvlive.ab5c6921.cdnviet.com
+api.alibabacloud.com
 api.blipsandchitz.me
+apilog-web.acfun.cn
 app-analytics-services.com
 app-measurement-cn.com
 app-measurement.com
@@ -3216,6 +3290,7 @@ channellive.leshantv.net
 chaoan.chaoantv.com
 clickserve.cc-dt.com
 client.amplifi.com
+cn.alibabacloud.com
 cn.download.nvidia.com
 cn.widevine.com
 cn.windowssearch.com
@@ -3311,6 +3386,11 @@ liveanevia.mncnow.id
 livecdn.fptplay.net
 livecdnh2.tvanywhere.ae
 lmt.scqstv.com
+log-sdk.gifshow.com
+log3-applog-hl.fqnovel.com
+log3-applog.fqnovel.com
+log5-applog-hl.fqnovel.com
+log5-applog.fqnovel.com
 m.567it.com
 m3u8.file.leshantv.net
 m3u8channel-bx.wuxianyaan.com
@@ -3334,12 +3414,29 @@ nhkw-zh-hlscomp.akamaized.net
 nhkwlive-xjp.akamaized.net
 nis.stream.publicradio.org
 nprnat-i.akamaihd.net
+ntp.aliyun.com
+ntp.tencent.com
+ntp1.aliyun.com
+ntp1.tencent.com
+ntp2.aliyun.com
+ntp2.tencent.com
+ntp3.aliyun.com
+ntp3.tencent.com
+ntp4.aliyun.com
+ntp4.tencent.com
+ntp5.aliyun.com
+ntp5.tencent.com
+ntp6.aliyun.com
+ntp7.aliyun.com
 ntservicepack.microsoft.com
 o.pki.goog
 ocsp.pki.goog
 origin-a.akamaihd.ne
 origin-a.akamaihd.net
 ott-live.olympicchannel.com
+p3-ad-sign.byteimg.com
+p6-ad-sign.byteimg.com
+p9-ad-sign.byteimg.com
 play.jinnantv.top
 play.scrstv.com
 play.sngdxsn.com
@@ -3363,6 +3460,10 @@ rfimonde-lh.akamaihd.net
 rmtv24hweblive-lh.akamaihd.net
 rthklive1-lh.akamaihd.net
 rthklive2-lh.akamaihd.net
+rtlog3-applog-hl.fqnovel.com
+rtlog3-applog.fqnovel.com
+rtlog5-applog-hl.fqnovel.com
+rtlog5-applog.fqnovel.com
 rtvcdn.com.au
 sdn-global-live-streaming-packager-cache-3qsdn.akamaized.net
 seb.sason.top
@@ -3373,6 +3474,7 @@ sohucao.duapp.com
 staging-controlbe.floonet.goog
 staging-databe.floonet.goog
 staging.databe.floonet.goog
+status.alibabacloud.com
 steamcommunity-a.akamaihd.net
 storeedgefd.dsx.mp.microsoft.com
 stream.baoxinwen.com
@@ -3395,6 +3497,7 @@ stream01.dqtv123.com
 stream1.shopch.jp
 stream2.cprnetwork.org
 streamipcf.akamaized.net
+time.izatcloud.net
 time.xtracloud.net
 tl.gscm.tv
 trtcanlitv-lh.akamaihd.net
@@ -3411,6 +3514,7 @@ vss.cbnmtv.com
 w3.wifijiangyin.com
 wcnc-lh.akamaihd.net
 weather-lh.akamaihd.net
+wlog.kuaishou.com
 wosu.streamguys1.com
 wowza-stream.wbur.org
 wowza.montevideo.com.uy
