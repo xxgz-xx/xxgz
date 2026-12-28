@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Build Shadowrocket DOMAIN-SET files from MetaCubeX geosite lists (daily)."""
-import urllib.request, pathlib, datetime, subprocess
+import urllib.request, pathlib, subprocess
 
 BASE = "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/{}.list"
 ROOT = pathlib.Path(__file__).parent
-TODAY = datetime.date.today().isoformat()
 
 def fetch(name):
     url = BASE.format(name)
@@ -26,7 +25,7 @@ def convert(name):
     return sorted(domains)
 
 def write(fname, data, label):
-    text = (f"# {label} updated {TODAY}\n"
+    text = (f"# {label}\n"
             "# Source: MetaCubeX/meta-rules-dat geosite (daily)\n"
             + "\n".join(data) + "\n")
     (ROOT / fname).write_text(text, encoding="utf-8")
@@ -54,5 +53,5 @@ for src, dst in [("BanAD", "banad.list"), ("BanProgramAD", "banprogramad.list")]
         text = subprocess.check_output(["curl", "-fsSL", "--retry", "3", url], timeout=120).decode("utf-8")
     lines = [l for l in text.splitlines() if l.strip() and not l.startswith("#")]
     assert len(lines) > 500, (src, len(lines))
-    (ROOT / dst).write_text(f"# {src} mirror updated {TODAY}\n# Source: ACL4SSR/ACL4SSR (daily mirror)\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / dst).write_text(f"# {src} mirror\n# Source: ACL4SSR/ACL4SSR (daily mirror)\n" + "\n".join(lines) + "\n", encoding="utf-8")
     print(dst, len(lines))
