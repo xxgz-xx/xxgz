@@ -1,5 +1,8 @@
 # CN domain split 10/32
 # Source: MetaCubeX/meta-rules-dat geosite (daily)
+.ele12.com
+.elec100.com
+.elecfans.com
 .elecfans.net
 .elecinfo.com
 .elecloud8.com
@@ -3393,5 +3396,3 @@
 .ftls.xyz
 .ftlzghz.com
 .ftmespro.com
-.ftnwater.com
-.ftoc.com

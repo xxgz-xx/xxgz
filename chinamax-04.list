@@ -1,8 +1,5 @@
 # CN domain split 4/32
 # Source: MetaCubeX/meta-rules-dat geosite (daily)
-.akplayer.com
-.akppt.net
-.akptfe.com
 .akr-developers.com
 .akru.plus
 .akspeedy.com
@@ -422,6 +419,10 @@
 .allrace.com
 .allred.vip
 .allsafeip.com
+.allsaints.group
+.allsaints.site
+.allsaints.tv
+.allsaintsm.com
 .allsaintsmusic.com
 .allschool.com
 .allschoolcdn.com
@@ -1672,6 +1673,9 @@
 .aso114.com
 .aso120.com
 .asoasm.com
+.asofme.com
+.asofone.com
+.asofone.xyz
 .asosde.com
 .asosoaiid.com
 .asp168.com
@@ -2552,6 +2556,7 @@
 .baiduxiaodai.com
 .baiduxiaoshuo.com
 .baiduyangguang.org
+.baiduyijian.com
 .baiduyun.com
 .baiduyun.wiki
 .baiduyuncdn.com
@@ -3391,7 +3396,3 @@
 .bctts.com
 .bctuitui.com
 .bcty365.com
-.bcvbw.com
-.bcwangluo.net
-.bcxgame.com
-.bcxgps.com

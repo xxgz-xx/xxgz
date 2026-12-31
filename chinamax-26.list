@@ -1,16 +1,5 @@
 # CN domain split 26/32
 # Source: MetaCubeX/meta-rules-dat geosite (daily)
-.tcsdk.com
-.tcsdzz.com
-.tcseny.com
-.tcsisu.com
-.tcsnake.com
-.tcspbj.com
-.tcss.qq.com
-.tcsurg.org
-.tctask.com
-.tctip.com
-.tctong.com
 .tctpwebank.com
 .tctpwebankcdn.net
 .tctpxwebank.com
@@ -407,6 +396,7 @@
 .tencentcloudipv6.com
 .tencentcloudlab.com
 .tencentcloudlive.com
+.tencentcloudmaas.com
 .tencentcloudmarket.com
 .tencentcloudmq.com
 .tencentcloudns.com
@@ -3395,3 +3385,14 @@
 .txhy1699.com
 .txie.club
 .txitech.com
+.txjhqh.com
+.txjscl.com
+.txjsjgs888.com
+.txjy689.com
+.txkjaisa.asia
+.txlctong.com
+.txleshare.com
+.txlivecdn.com
+.txlivecdn2.com
+.txlt.com
+.txlzp.com

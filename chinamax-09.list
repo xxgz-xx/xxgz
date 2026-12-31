@@ -1,5 +1,8 @@
 # CN domain split 9/32
 # Source: MetaCubeX/meta-rules-dat geosite (daily)
+.dhkm.vip
+.dhkq120.com
+.dhkqyy.com
 .dhlfki.shop
 .dhlzhif.asia
 .dhmeri.com
@@ -1309,6 +1312,7 @@
 .doubanio.com
 .doubao-dev.com
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaocdn.com
 .doubaozhidao.com
@@ -3392,6 +3396,3 @@
 .ele.to
 .ele001.com
 .ele1.com
-.ele12.com
-.elec100.com
-.elecfans.com

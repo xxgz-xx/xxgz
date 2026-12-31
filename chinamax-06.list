@@ -1,5 +1,8 @@
 # CN domain split 6/32
 # Source: MetaCubeX/meta-rules-dat geosite (daily)
+.c-t.work
+.c-thme.com
+.c-vcc.com
 .c-wms.com
 .c-yl.com
 .c.sayhi.360.cn
@@ -1142,6 +1145,7 @@
 .cddscj.com
 .cddsgk.com
 .cddwlkj.com
+.cddyjy.com
 .cdeaa.com
 .cdedu.com
 .cdeledu.com
@@ -1877,6 +1881,7 @@
 .cgris.net
 .cgrpark.com
 .cgrzzl.com
+.cgsan.com
 .cgsec.com
 .cgsfusion.com
 .cgsoft.net
@@ -3391,7 +3396,3 @@
 .chinamobileltd.com
 .chinamost.net
 .chinamotian.com
-.chinamsa.org
-.chinamule.com
-.chinamuscle.org
-.chinamusical.net
