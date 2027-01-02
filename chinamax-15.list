@@ -1,5 +1,7 @@
 # CN domain split 15/32
 # Source: MetaCubeX/meta-rules-dat geosite (daily)
+.ibashu.net
+.ibatty.com
 .ibayapp.com
 .ibb2b.com
 .ibbwhat.com
@@ -649,6 +651,7 @@
 .iflyink.com
 .iflyiot.com
 .iflynote.com
+.iflypix.com
 .iflyread.com
 .iflyrec.com
 .iflyresearch.com
@@ -3394,5 +3397,3 @@
 .jhypcy.com
 .jhytech.com
 .jhzdhjt.com
-.jhzhizao.com
-.jhzhkj.com

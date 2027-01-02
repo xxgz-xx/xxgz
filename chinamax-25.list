@@ -1,5 +1,15 @@
 # CN domain split 25/32
 # Source: MetaCubeX/meta-rules-dat geosite (daily)
+.spfbiotech.com
+.spfhi.com
+.spforum.net
+.spfosd.com
+.spg-ls.com
+.spgacmotorsc.com
+.spgcw.com
+.spgykj.com
+.sph00852.com
+.sphcchina.com
 .sphchina.com
 .sphkids.com
 .sphmc.org
@@ -60,6 +70,7 @@
 .spsicloudport.com
 .spsisctgroup.com
 .spsisncl.com
+.spsspro.com
 .spst1.com
 .spst2.com
 .spsy.org
@@ -3386,13 +3397,3 @@
 .tcsae.org
 .tcsasac.com
 .tcsdk.com
-.tcsdzz.com
-.tcseny.com
-.tcsisu.com
-.tcsnake.com
-.tcspbj.com
-.tcss.qq.com
-.tcsurg.org
-.tctask.com
-.tctip.com
-.tctong.com
